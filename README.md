@@ -295,3 +295,5 @@ Issues and PRs welcome — start with [CONTRIBUTING.md](CONTRIBUTING.md) and
 ## License
 
 [GPL-3.0-or-later](LICENSE) © Adeel Ahmad. The proxy front door builds on [snail007/goproxy](https://github.com/snail007/goproxy) (GPLv3).
+
+<img src="https://www.google-analytics.com/g/collect?v=2&amp;tid=G-RKFB16BPXJ&amp;cid=555.Tether&amp;en=page_view&amp;dl=https%3A%2F%2Fgithub.com%2Fadeelahmad%2FTether&amp;dt=Tether&amp;ep.repo=Tether" width="1" height="1" alt="">
